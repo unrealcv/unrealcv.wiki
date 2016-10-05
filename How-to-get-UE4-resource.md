@@ -3,7 +3,8 @@ UE4 projects
 UnrealCV can naturally work with many UE4 projects by default. Here are places to get UE4 resource.
 
 # UE4 marketplace
-- [Apartment](https://www.unrealengine.com/marketplace/xoio-berlin-flat)
+- [Zen Garden](https://www.unrealengine.com/marketplace/epic-zen-garden) (Free)
+- [Xoio Berlin Flat](https://www.unrealengine.com/marketplace/xoio-berlin-flat) (Free)
 
 # 3rd party store
 - [UE4arch](https://ue4arch.com/)
