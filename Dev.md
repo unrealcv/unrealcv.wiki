@@ -1,11 +1,10 @@
 # Dev
-> Under construction
-
-This page will provide help about setting up the dev environment.
+This page will provide help for setting up the dev environment.
 
 Contents will be included: How to compile the plugin, How to implement new commands, How to package a UE4 binary for others to use.
 
 # Compile the plugin
+> Under construction
 
 The plugin can be compiled in two ways.
 
