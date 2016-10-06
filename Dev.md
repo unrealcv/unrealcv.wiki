@@ -1,7 +1,11 @@
 # Dev
 This page will provide help for setting up the dev environment.
 
-Contents will be included: How to compile the plugin, How to implement new commands, How to package a UE4 binary for others to use.
+Contents will be included
+- Compile the plugin
+- Implement new commands
+- Package a UE4 binary for others to use
+and more
 
 # Compile the plugin
 > Under construction
